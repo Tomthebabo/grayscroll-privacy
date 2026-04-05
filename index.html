@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrayScroll - Privacy Policy</title>
+    <style>
+        :root {
+            --bg: #0f1117;
+            --surface: #1a1d27;
+            --border: #2a2d3a;
+            --text: #e0e0e6;
+            --text-muted: #8b8fa3;
+            --accent: #7c8aff;
+            --accent-dim: #5a65c0;
+            --heading: #f0f0f5;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        header {
+            text-align: center;
+            padding-bottom: 40px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 40px;
+        }
+
+        .app-icon {
+            width: 72px;
+            height: 72px;
+            background: linear-gradient(135deg, #3a3d4a, #7c8aff);
+            border-radius: 16px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: var(--heading);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .effective-date {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 4px 14px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .lang-nav {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            margin-bottom: 40px;
+        }
+
+        .lang-nav a {
+            color: var(--accent);
+            text-decoration: none;
+            padding: 6px 16px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-size: 0.9rem;
+            transition: background 0.2s, border-color 0.2s;
+        }
+
+        .lang-nav a:hover {
+            background: var(--surface);
+            border-color: var(--accent-dim);
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            color: var(--heading);
+            margin: 36px 0 14px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h3 {
+            font-size: 1.1rem;
+            color: var(--heading);
+            margin: 24px 0 8px;
+        }
+
+        p {
+            margin-bottom: 12px;
+        }
+
+        ul {
+            margin: 8px 0 16px 24px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        code {
+            background: var(--surface);
+            padding: 2px 7px;
+            border-radius: 4px;
+            font-size: 0.88em;
+            color: var(--accent);
+            border: 1px solid var(--border);
+        }
+
+        .section-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 20px 0;
+        }
+
+        .highlight {
+            border-left: 3px solid var(--accent);
+            padding-left: 16px;
+            margin: 16px 0;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+
+        .divider {
+            border: none;
+            border-top: 2px solid var(--accent-dim);
+            margin: 60px 0 40px;
+        }
+
+        .permission-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+        }
+
+        .permission-table th,
+        .permission-table td {
+            text-align: left;
+            padding: 10px 14px;
+            border-bottom: 1px solid var(--border);
+            font-size: 0.92rem;
+        }
+
+        .permission-table th {
+            color: var(--text-muted);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.78rem;
+            letter-spacing: 0.5px;
+        }
+
+        .permission-table td:first-child {
+            color: var(--accent);
+            white-space: nowrap;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 24px 16px 60px;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            h2 {
+                font-size: 1.2rem;
+            }
+
+            .permission-table th,
+            .permission-table td {
+                padding: 8px 10px;
+                font-size: 0.85rem;
+            }
+
+            .section-card {
+                padding: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="app-icon" aria-hidden="true">G</div>
+            <h1>GrayScroll</h1>
+            <p class="subtitle">Privacy Policy</p>
+            <span class="effective-date">Effective: April 4, 2026</span>
+        </header>
+
+        <nav class="lang-nav">
+            <a href="#english">English</a>
+            <a href="#deutsch">Deutsch</a>
+        </nav>
+
+        <!-- ==================== ENGLISH ==================== -->
+        <section id="english">
+            <h2>Privacy Policy</h2>
+
+            <p>This privacy policy describes how GrayScroll ("the App") handles user data. GrayScroll is designed with a strict privacy-first approach: <strong>no data is collected, stored, or transmitted</strong>.</p>
+
+            <div class="highlight">
+                GrayScroll does not collect any personal data. Everything stays on your device.
+            </div>
+
+            <h2>1. Information We Collect</h2>
+            <p><strong>None.</strong> GrayScroll does not collect, store, or transmit any personal information or usage data. The app has no servers, no databases, and no analytics infrastructure.</p>
+
+            <h2>2. Permissions Used</h2>
+            <p>GrayScroll requires certain Android permissions to function. Each permission is used solely for its stated purpose and never to access personal data.</p>
+
+            <div class="section-card">
+                <table class="permission-table">
+                    <thead>
+                        <tr>
+                            <th>Permission</th>
+                            <th>Purpose</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>AccessibilityService</td>
+                            <td>Detects which app is currently in the foreground by reading only the package name (e.g., <code>com.instagram.android</code>). This is used to automatically toggle grayscale mode based on user-configured app rules. <strong>No screen content, text, passwords, or personal data is read.</strong></td>
+                        </tr>
+                        <tr>
+                            <td>WRITE_SECURE_SETTINGS</td>
+                            <td>Toggles the system grayscale display mode on or off. This is the core functionality of the app. Requires a one-time ADB setup by the user.</td>
+                        </tr>
+                        <tr>
+                            <td>QUERY_ALL_PACKAGES</td>
+                            <td>Lists installed apps so the user can select which apps should trigger grayscale mode. The list is displayed locally and never leaves the device.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>AccessibilityService Declaration</h3>
+            <p>GrayScroll uses Android's AccessibilityService solely to detect foreground app changes. The service:</p>
+            <ul>
+                <li>Only reads the package name of the currently active app</li>
+                <li>Does <strong>not</strong> read any screen content or text</li>
+                <li>Does <strong>not</strong> read passwords, form inputs, or messages</li>
+                <li>Does <strong>not</strong> capture screenshots or record the screen</li>
+                <li>Does <strong>not</strong> interact with or modify content in other apps</li>
+                <li>Does <strong>not</strong> transmit any information to external servers</li>
+            </ul>
+
+            <h2>3. Data Storage</h2>
+            <p>All user preferences (such as which apps trigger grayscale) are stored locally on the device using Android's standard SharedPreferences. No data is stored externally or in the cloud.</p>
+
+            <h2>4. Data Sharing and Transmission</h2>
+            <p><strong>GrayScroll does not share any data with third parties.</strong> The app:</p>
+            <ul>
+                <li>Has no network communication capabilities</li>
+                <li>Contains no analytics or tracking SDKs</li>
+                <li>Contains no advertising frameworks</li>
+                <li>Does not integrate with any third-party services</li>
+                <li>Does not send crash reports or diagnostics externally</li>
+            </ul>
+
+            <h2>5. Third-Party Services</h2>
+            <p>GrayScroll does not use any third-party services, SDKs, libraries, or APIs that collect user data. There are no ads, no analytics (such as Google Analytics or Firebase), and no tracking of any kind.</p>
+
+            <h2>6. Children's Privacy</h2>
+            <p>GrayScroll does not collect any personal information from anyone, including children under the age of 13. The app is safe for users of all ages as it processes no personal data whatsoever.</p>
+
+            <h2>7. Security</h2>
+            <p>Since GrayScroll does not collect or transmit any data, there are no data security risks associated with the app. All configuration is stored locally on the device and protected by the Android operating system's built-in security mechanisms.</p>
+
+            <h2>8. Your Rights</h2>
+            <p>Since no personal data is collected, there is no data to access, modify, or delete. If you uninstall the app, all locally stored preferences are automatically removed by the Android system.</p>
+
+            <h2>9. Changes to This Policy</h2>
+            <p>If this privacy policy is updated, the changes will be reflected on this page with an updated effective date. As the app does not collect any data, significant changes are unlikely.</p>
+
+            <h2>10. Contact</h2>
+            <div class="section-card">
+                <p><strong>Developer:</strong> Tom</p>
+                <p>If you have questions or concerns about this privacy policy, please open an issue on the GrayScroll GitHub repository.</p>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <!-- ==================== DEUTSCH ==================== -->
+        <section id="deutsch">
+            <h2>Datenschutzerkl&auml;rung</h2>
+
+            <p>Diese Datenschutzerkl&auml;rung beschreibt, wie GrayScroll ("die App") mit Nutzerdaten umgeht. GrayScroll wurde mit einem strikten Privacy-First-Ansatz entwickelt: <strong>Es werden keine Daten erhoben, gespeichert oder &uuml;bertragen.</strong></p>
+
+            <div class="highlight">
+                GrayScroll erhebt keinerlei personenbezogene Daten. Alles bleibt auf deinem Ger&auml;t.
+            </div>
+
+            <h2>1. Erhobene Daten</h2>
+            <p><strong>Keine.</strong> GrayScroll erhebt, speichert oder &uuml;bertr&auml;gt keinerlei pers&ouml;nliche Informationen oder Nutzungsdaten. Die App hat keine Server, keine Datenbanken und keine Analyse-Infrastruktur.</p>
+
+            <h2>2. Verwendete Berechtigungen</h2>
+            <p>GrayScroll ben&ouml;tigt bestimmte Android-Berechtigungen, um zu funktionieren. Jede Berechtigung wird ausschlie&szlig;lich f&uuml;r den angegebenen Zweck verwendet und niemals zum Zugriff auf pers&ouml;nliche Daten.</p>
+
+            <div class="section-card">
+                <table class="permission-table">
+                    <thead>
+                        <tr>
+                            <th>Berechtigung</th>
+                            <th>Zweck</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>AccessibilityService</td>
+                            <td>Erkennt, welche App gerade im Vordergrund ist, indem nur der Paketname gelesen wird (z.B. <code>com.instagram.android</code>). Dies wird verwendet, um den Graustufen-Modus basierend auf benutzerdefinierten App-Regeln umzuschalten. <strong>Es werden keine Bildschirminhalte, Texte, Passw&ouml;rter oder pers&ouml;nliche Daten gelesen.</strong></td>
+                        </tr>
+                        <tr>
+                            <td>WRITE_SECURE_SETTINGS</td>
+                            <td>Schaltet den System-Graustufen-Modus ein oder aus. Dies ist die Kernfunktion der App. Erfordert eine einmalige ADB-Einrichtung durch den Nutzer.</td>
+                        </tr>
+                        <tr>
+                            <td>QUERY_ALL_PACKAGES</td>
+                            <td>Listet installierte Apps auf, damit der Nutzer ausw&auml;hlen kann, welche Apps den Graustufen-Modus ausl&ouml;sen sollen. Die Liste wird nur lokal angezeigt und verlässt niemals das Ger&auml;t.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Erkl&auml;rung zum AccessibilityService</h3>
+            <p>GrayScroll nutzt den Android AccessibilityService ausschlie&szlig;lich zur Erkennung von App-Wechseln im Vordergrund. Der Dienst:</p>
+            <ul>
+                <li>Liest nur den Paketnamen der aktuell aktiven App</li>
+                <li>Liest <strong>keine</strong> Bildschirminhalte oder Texte</li>
+                <li>Liest <strong>keine</strong> Passw&ouml;rter, Formulareingaben oder Nachrichten</li>
+                <li>Erstellt <strong>keine</strong> Screenshots und nimmt den Bildschirm nicht auf</li>
+                <li>Interagiert <strong>nicht</strong> mit Inhalten anderer Apps und ver&auml;ndert diese nicht</li>
+                <li>&Uuml;bertr&auml;gt <strong>keine</strong> Informationen an externe Server</li>
+            </ul>
+
+            <h2>3. Datenspeicherung</h2>
+            <p>Alle Nutzereinstellungen (z.B. welche Apps den Graustufen-Modus ausl&ouml;sen) werden lokal auf dem Ger&auml;t in den Standard-SharedPreferences von Android gespeichert. Es werden keine Daten extern oder in der Cloud gespeichert.</p>
+
+            <h2>4. Datenweitergabe und &Uuml;bertragung</h2>
+            <p><strong>GrayScroll gibt keine Daten an Dritte weiter.</strong> Die App:</p>
+            <ul>
+                <li>Hat keine Netzwerkkommunikationsf&auml;higkeiten</li>
+                <li>Enth&auml;lt keine Analyse- oder Tracking-SDKs</li>
+                <li>Enth&auml;lt keine Werbefunktionen</li>
+                <li>Ist mit keinen Drittanbieter-Diensten verbunden</li>
+                <li>Sendet keine Absturzberichte oder Diagnosen nach au&szlig;en</li>
+            </ul>
+
+            <h2>5. Drittanbieter-Dienste</h2>
+            <p>GrayScroll verwendet keine Drittanbieter-Dienste, SDKs, Bibliotheken oder APIs, die Nutzerdaten erfassen. Es gibt keine Werbung, keine Analysedienste (wie Google Analytics oder Firebase) und keinerlei Tracking.</p>
+
+            <h2>6. Datenschutz f&uuml;r Kinder</h2>
+            <p>GrayScroll erhebt keine pers&ouml;nlichen Informationen von Personen, einschlie&szlig;lich Kindern unter 13 Jahren. Die App ist f&uuml;r Nutzer jeden Alters geeignet, da keinerlei pers&ouml;nliche Daten verarbeitet werden.</p>
+
+            <h2>7. Sicherheit</h2>
+            <p>Da GrayScroll keine Daten erhebt oder &uuml;bertr&auml;gt, bestehen keine Datensicherheitsrisiken im Zusammenhang mit der App. Alle Einstellungen werden lokal gespeichert und durch die eingebauten Sicherheitsmechanismen des Android-Betriebssystems gesch&uuml;tzt.</p>
+
+            <h2>8. Deine Rechte</h2>
+            <p>Da keine personenbezogenen Daten erhoben werden, gibt es keine Daten, auf die zugegriffen, die ge&auml;ndert oder gel&ouml;scht werden m&uuml;ssten. Bei Deinstallation der App werden alle lokal gespeicherten Einstellungen automatisch vom Android-System entfernt.</p>
+
+            <h2>9. &Auml;nderungen dieser Erkl&auml;rung</h2>
+            <p>Falls diese Datenschutzerkl&auml;rung aktualisiert wird, werden die &Auml;nderungen auf dieser Seite mit einem aktualisierten G&uuml;ltigkeitsdatum ver&ouml;ffentlicht. Da die App keine Daten erhebt, sind wesentliche &Auml;nderungen unwahrscheinlich.</p>
+
+            <h2>10. Kontakt</h2>
+            <div class="section-card">
+                <p><strong>Entwickler:</strong> Tom</p>
+                <p>Bei Fragen oder Bedenken zu dieser Datenschutzerkl&auml;rung er&ouml;ffne bitte ein Issue im GrayScroll GitHub-Repository.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 GrayScroll. All rights reserved.</p>
+            <p style="margin-top: 4px;">This app is free, open source, and contains no ads or tracking.</p>
+        </footer>
+    </div>
+</body>
+</html>
